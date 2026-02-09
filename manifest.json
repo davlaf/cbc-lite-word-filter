@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "CBC Lite Positiveifier",
+  "version": "1.0",
+  "description": "Filters news headlines on cbc.ca/lite based on a configurable block list.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.cbc.ca/lite/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "CBC Lite Positiveifier",
+    "default_popup": "ui/options.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.cbc.ca/lite/*"
+      ],
+      "js": [
+        "scripts/content.js"
+      ]
+    }
+  ],
+  "options_ui": {
+    "page": "ui/options.html",
+    "open_in_tab": true
+  }
+}

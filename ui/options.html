@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBC Lite Filter Options</title>
+    <link rel="stylesheet" href="options.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CBC Lite News Filter</h1>
+            <p>Enter words to block headlines from your feed.</p>
+        </header>
+        
+        <main>
+            <div class="input-group">
+                <input type="text" id="word-input" placeholder="Enter word or phrase...">
+                <button id="add-btn">Add to List</button>
+            </div>
+            
+            <div class="list-section">
+                <h2>Blocked Words</h2>
+                <ul id="block-list"></ul>
+            </div>
+        </main>
+    </div>
+    <script src="../scripts/options.js"></script>
+</body>
+</html>
